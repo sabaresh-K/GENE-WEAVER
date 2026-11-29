@@ -5,3 +5,4 @@ dask>=2024.1.0
 textual>=0.50.0
 pynvml>=11.5.0
 pytest>=8.0.0
+pytest-asyncio>=0.23.0
